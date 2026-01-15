@@ -4,13 +4,13 @@ A compact QOI encoder in SystemVerilog for fixed 30x40 RGBA images, with a Veril
 
 ## Screenshots
 
-Random 30x40 image (8x scale):
-
-![Random 30x40](assets/png/random_8x.png)
-
-Smiley 30x40 image (8x scale):
+Smiley 30x40 image (8x scale) — RGBA: 4800 bytes, QOI: 205 bytes:
 
 ![Smiley 30x40](assets/png/smiley_8x.png)
+
+Random 30x40 image (8x scale) — RGBA: 4800 bytes, QOI: 4822 bytes:
+
+![Random 30x40](assets/png/random_8x.png)
 
 ## Repo layout
 
