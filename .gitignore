@@ -1,0 +1,14 @@
+# Verilator build outputs
+obj_dir/
+Vtb_qoi_encoder
+
+# Tooling artifacts
+*.o
+*.a
+*.d
+*.log
+*.vcd
+*.fst
+
+# OS files
+.DS_Store
